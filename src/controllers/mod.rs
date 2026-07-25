@@ -1,1 +1,1 @@
-pub mod auth;
+// controllers-inject (do not remove)
