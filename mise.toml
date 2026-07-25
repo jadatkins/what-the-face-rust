@@ -1,0 +1,4 @@
+[tools]
+"cargo:loco" = "latest"
+rust = "1"
+"cargo:sea-orm-cli" = "2"
